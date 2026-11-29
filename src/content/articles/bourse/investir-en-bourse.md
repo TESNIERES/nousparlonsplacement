@@ -41,7 +41,7 @@ Ce guide pose les bases pour comprendre avant de commencer : enveloppes, actions
 
 ## Comment fonctionne la bourse ?
 
-La bourse est un marché où s'échangent des titres financiers. Une **action** est une part du capital d'une entreprise : en l'achetant, tu deviens actionnaire, donc copropriétaire d'une toute petite fraction de la société. Une **obligation** est un prêt consenti à une entreprise ou à un État, rémunéré par des intérêts et remboursé à une date prévue.
+La bourse est un marché où s'échangent des titres financiers. Une **action** est une part du capital d'une entreprise : en l'achetant, tu deviens actionnaire, donc copropriétaire d'une toute petite fraction de la société. Une **obligation** est un prêt consenti à une entreprise ou à un État, rémunéré par des intérêts et remboursé à une date prévue ([comment fonctionne une obligation](/bourse/obligations/)).
 
 Une action peut te rapporter de deux façons :
 

@@ -3,9 +3,9 @@ terme: "Obligation"
 definition: "Titre de dette émis par un État, une collectivité ou une entreprise, qui verse en général des intérêts appelés coupons et rembourse le capital à l'échéance, sauf défaut."
 description: "Définition d'une obligation : comment tu prêtes à un État ou une entreprise, le coupon, le remboursement à l'échéance et les risques de défaut et de taux."
 categorie: bourse
-misAJour: 2026-11-01
-voirAussi: [action, rendement, opcvm, diversification]
-guide: /bourse/investir-en-bourse/
+misAJour: 2026-11-29
+voirAussi: [action, coupon, rendement, opcvm, diversification]
+guide: /bourse/obligations/
 ---
 
 Quand tu achètes une obligation, tu prêtes de l'argent à celui qui l'émet. L'AMF la décrit comme une part d'un emprunt émis par un État, une collectivité locale ou une entreprise[^1]. En échange, tu reçois des intérêts versés périodiquement, le coupon, puis tu récupères ta mise de départ à l'échéance, sauf en cas de faillite de l'émetteur[^1].
