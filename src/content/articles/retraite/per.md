@@ -158,7 +158,7 @@ Le PFU (prélèvement forfaitaire unique, aussi appelé flat tax) est expliqué 
 {"type":"flux","titre":"Entrée à 30 %, sortie à 11 % : l'écart de tranche fait l'intérêt de la déduction","sousTitre":"Exemple : 3 000 € de versements déduits, qui ont rapporté 1 200 € de gains, sortis en capital à la retraite.","etapes":[{"titre":"À l'entrée : 900 € d'impôt en moins","texte":"3 000 € déduits avec une tranche marginale de 30 %."},{"titre":"À la sortie : 330 € d'impôt sur les versements","texte":"Imposés au barème avec une tranche de 11 %, sans prélèvements sociaux."},{"titre":"Sur les gains : 376,80 € de PFU","texte":"1 200 € taxés à 31,4 %."}],"source":"Exemple hypothétique, règles Service-Public.fr, fiche F34982"}
 ```
 
-La part versements s'ajoute à tes autres revenus de l'année : un retrait important peut te faire changer de tranche. Une sortie en plusieurs fois étale cette imposition sur plusieurs années.
+La part versements s'ajoute à tes autres revenus de l'année : un retrait important peut te faire changer de tranche. Une sortie en plusieurs fois étale cette imposition sur plusieurs années. Le partage de chaque retrait entre versements et gains, le système du quotient et la déclaration sont détaillés dans notre article sur [la sortie du PER en capital](/retraite/per-sortie-en-capital/).
 
 Pour la rente, la fraction imposée aux prélèvements sociaux (et, pour les versements non déduits, à l'impôt) dépend de ton âge au premier versement de la rente[^1] :
 

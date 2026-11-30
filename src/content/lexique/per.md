@@ -21,7 +21,7 @@ Avant 70 ans, les versements volontaires sont déductibles du revenu imposable p
 
 > **Exemple.** Tu verses 2 000 € et ton taux marginal d'imposition est, par hypothèse, de 30 %. La déduction réduit ton impôt de 600 € l'année du versement. À la sortie en capital, ces 2 000 € seront imposés au barème progressif, sans abattement[^1].
 
-À la sortie en capital, les gains sont soumis au [PFU](/lexique/pfu/), au taux global de 31,4 % pour les intérêts perçus depuis le 1er janvier 2026[^1]. Selon les supports choisis, l'épargne d'un PER peut être exposée à un risque de perte en capital. L'effet du temps, via les [intérêts composés](/lexique/interets-composes/), joue sur des durées longues.
+À la sortie en capital, les gains sont soumis au [PFU](/lexique/pfu/), au taux global de 31,4 % pour les intérêts perçus depuis le 1er janvier 2026[^1]. Le partage d'un retrait entre versements et gains est expliqué dans l'article sur [la sortie du PER en capital](/retraite/per-sortie-en-capital/). Selon les supports choisis, l'épargne d'un PER peut être exposée à un risque de perte en capital. L'effet du temps, via les [intérêts composés](/lexique/interets-composes/), joue sur des durées longues.
 
 L'intérêt de la déduction dépend de ton taux d'imposition aujourd'hui et à la retraite : un conseiller habilité peut t'aider à faire le calcul pour ta situation. Le guide [PER : fonctionnement, déduction, sortie](/retraite/per/) détaille les règles.
 

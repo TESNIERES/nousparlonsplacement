@@ -5,7 +5,7 @@ definition: "Taux de la dernière tranche du barème de l'impôt sur le revenu a
 description: "Définition de la tranche marginale d'imposition (TMI) : barème 2026, calcul avec le quotient familial, différence avec le taux moyen d'imposition."
 categorie: fiscalite
 misAJour: 2026-11-10
-voirAussi: [pfu, prelevements-sociaux, per]
+voirAussi: [pfu, prelevements-sociaux, per, systeme-du-quotient]
 guide: /fiscalite/tranche-marginale-imposition/
 ---
 
