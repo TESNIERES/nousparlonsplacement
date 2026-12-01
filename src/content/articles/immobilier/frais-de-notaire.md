@@ -181,6 +181,7 @@ Pour estimer tes frais avant de signer, pose-toi ces questions :
 - Y a-t-il du mobilier à détailler dans l'acte, et qui paie la commission d'agence selon le mandat ?
 - Quelle garantie de prêt ta banque te propose-t-elle, et combien coûte-t-elle chez le notaire ?
 - Te reste-t-il une épargne de précaution une fois l'apport et les frais payés ?
+- Combien d'années garderas-tu le logement pour amortir ces frais ? La méthode est détaillée dans [acheter ou louer sa résidence principale](/immobilier/acheter-ou-louer/).
 
 Pour toute question sur ton dossier, le notaire chargé de la vente reste ton interlocuteur.
 

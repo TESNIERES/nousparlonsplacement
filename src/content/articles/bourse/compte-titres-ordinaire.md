@@ -5,7 +5,7 @@ description: "Compte-titres ordinaire : titres acceptés, différences avec le P
 categorie: bourse
 type: article
 publie: 2026-11-14
-misAJour: 2026-11-14
+misAJour: 2026-12-01
 motCle: "compte-titres ordinaire"
 chiffre:
   valeur: "31,4 %"
@@ -15,7 +15,7 @@ essentiel:
   - "En 2026, dividendes et plus-values y sont imposés à 31,4 % par défaut : 12,8 % d'impôt et 18,6 % de prélèvements sociaux."
   - "Une moins-value s'impute sur les plus-values de la même année, puis des dix années suivantes, jamais sur ton revenu global."
   - "Au décès, les titres entrent dans la succession, et leur valeur à cette date devient le prix d'acquisition des héritiers."
-  - "Sous conditions de revenus, la dispense de l'acompte de 12,8 % sur les dividendes de 2027 se demande au plus tard le 30 novembre 2026."
+  - "Sous conditions de revenus, la dispense de l'acompte de 12,8 % sur les dividendes de 2028 se demande au plus tard le 30 novembre 2027."
 faq:
   - q: "Quelle différence entre un compte-titres ordinaire et un PEA ?"
     r: "Le compte-titres n'a pas de plafond, accepte tous types de titres, peut être joint et s'ouvre à tout âge. En contrepartie, ses dividendes et plus-values sont imposés au titre de l'année où tu les encaisses, à 31,4 % par défaut en 2026. Le PEA est limité à 150 000 € de versements et aux actions européennes, mais après cinq ans ses gains échappent à l'impôt sur le revenu, les prélèvements sociaux restant dus."
@@ -75,7 +75,7 @@ Par défaut, l'impôt définitif est le prélèvement forfaitaire unique (PFU) d
 
 Selon Service-Public.fr, le barème est en général plus favorable si tu n'es pas imposable ou si ta [tranche marginale d'imposition](/fiscalite/tranche-marginale-imposition/) est de 11 %, et le PFU à partir de 30 %[^3]. Pour les revenus de 2026, déclarés en 2027, et ceux des années suivantes, tu pourras renoncer à l'option si elle se révèle finalement défavorable[^3]. Les calculs détaillés des deux options figurent dans notre guide de [la fiscalité des placements](/fiscalite/fiscalite-des-placements/).
 
-> **À savoir.** L'acompte de 12,8 % n'est pas obligatoire pour tout le monde. Si le revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € pour une personne seule, ou à 75 000 € pour un couple marié ou pacsé, tu peux en être dispensé[^6][^3]. Pour les dividendes versés en 2027, c'est le revenu de 2025 qui compte, et l'attestation sur l'honneur doit parvenir à ton établissement au plus tard le **30 novembre 2026**[^3][^6]. Les prélèvements sociaux restent prélevés[^6]. La dispense allège ta trésorerie, pas ton impôt, qui reste calculé sur ta déclaration[^2].
+> **À savoir.** L'acompte de 12,8 % n'est pas obligatoire pour tout le monde. Si le revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € pour une personne seule, ou à 75 000 € pour un couple marié ou pacsé, tu peux en être dispensé[^6][^3]. L'échéance du 30 novembre 2026, qui valait pour les dividendes versés en 2027, est passée. Pour ceux de 2028, c'est le revenu de 2026 qui compte, et l'attestation sur l'honneur doit parvenir à ton établissement au plus tard le **30 novembre 2027**[^3][^6]. Les prélèvements sociaux restent prélevés[^6]. La dispense allège ta trésorerie, pas ton impôt, qui reste calculé sur ta déclaration[^2].
 
 Pour un ETF, ce prélèvement ne touche que la version qui distribue ses revenus : notre article [ETF capitalisant ou distribuant](/bourse/etf-capitalisant-ou-distribuant/) compare les deux versions sur un compte-titres, exemple chiffré à l'appui.
 
@@ -117,7 +117,7 @@ Le compte-titres est simple à ouvrir et sans plafond, mais chaque dividende et 
 
 - Ce que tu veux acheter est-il accepté dans un PEA, ou seulement sur un compte-titres ?
 - Ta tranche marginale rend-elle le barème plus intéressant que le PFU pour tes dividendes ?
-- Ton revenu fiscal de référence de 2025 te permet-il de demander la dispense d'acompte avant le 30 novembre 2026 ?
+- Ton revenu fiscal de référence de 2026 te permettra-t-il de demander la dispense d'acompte avant le 30 novembre 2027 ?
 - As-tu des moins-values reportables, et jusqu'à quelle année peux-tu les utiliser ?
 - À qui veux-tu transmettre ces titres, et sous quelle forme ?
 - Ta situation (montants importants, départ à l'étranger, titres non cotés) demande-t-elle l'avis d'un conseiller en investissements financiers, d'un notaire ou d'un avocat fiscaliste ?
@@ -126,7 +126,7 @@ Pour situer le compte-titres parmi les autres façons de placer ton épargne en 
 
 [^1]: [Le compte-titres ordinaire, un support pour investir en bourse](https://www.amf-france.org/sites/institutionnel/files/pdf/59244/fr/Le_compte-titres_ordinaire%2C_un_support_pour_investir_en_bourse.pdf?1768314389), Autorité des marchés financiers (AMF), mise à jour le 16 décembre 2025, page consultée le 14 novembre 2026.
 [^2]: [J'ai des valeurs mobilières, comment sont-elles imposées ?](https://www.impots.gouv.fr/particulier/questions/jai-des-valeurs-mobilieres-comment-sont-elles-imposees), impots.gouv.fr (DGFiP), mise à jour le 20 mars 2026. Prélèvement de 31,4 % à la perception (12,8 % et 18,6 %), imputation de l'acompte, option par la case 2OP.
-[^3]: [Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7?idFicheParent=F2613), Service-Public.fr (DILA), mise à jour le 15 avril 2026. Prélèvements sociaux à 18,6 % depuis le 1er janvier 2026, effets de l'option pour le barème, renonciation possible pour les revenus de 2026, dispense à demander au plus tard le 30 novembre 2026 pour 2027.
+[^3]: [Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7?idFicheParent=F2613), Service-Public.fr (DILA), mise à jour le 15 avril 2026, page consultée le 1er décembre 2026. Prélèvements sociaux à 18,6 % depuis le 1er janvier 2026, effets de l'option pour le barème, renonciation possible pour les revenus de 2026, dispense à demander au plus tard le 30 novembre de l'année précédant le paiement, sur le revenu fiscal de référence de l'avant-dernière année.
 [^4]: [Plan d'épargne en actions (PEA)](https://www.service-public.gouv.fr/particuliers/vosdroits/F2385), Service-Public.fr (DILA), mise à jour le 22 mai 2026.
 [^5]: [Les cessions mobilières](https://www.impots.gouv.fr/particulier/les-cessions-mobilieres), impots.gouv.fr (DGFiP), mise à jour le 8 avril 2026. Prix de cession et d'acquisition, titres reçus à titre gratuit, abattements pour durée de détention, imputation des moins-values.
 [^6]: [Puis-je bénéficier d'une dispense du prélèvement forfaitaire non libératoire ?](https://www.impots.gouv.fr/particulier/questions/puis-je-beneficier-dune-dispense-du-prelevement-forfaitaire-non-liberatoire), impots.gouv.fr (DGFiP), mise à jour le 7 avril 2026.

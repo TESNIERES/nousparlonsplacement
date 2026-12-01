@@ -55,7 +55,7 @@ Tu peux détenir l'immobilier en direct (tu es propriétaire du logement) ou ind
 
 ## Acheter sa résidence principale, est-ce un investissement ?
 
-Oui, au sens où tu construis un patrimoine au lieu de payer un loyer. Mais ce logement ne te verse aucun revenu, et l'argent mis dans l'apport et les frais ne travaille pas ailleurs. Les frais d'acquisition sont lourds dans l'ancien : voir [ce que l'on paie vraiment chez le notaire](/immobilier/frais-de-notaire/).
+Oui, au sens où tu construis un patrimoine au lieu de payer un loyer. Mais ce logement ne te verse aucun revenu, et l'argent mis dans l'apport et les frais ne travaille pas ailleurs. Les frais d'acquisition sont lourds dans l'ancien : voir [ce que l'on paie vraiment chez le notaire](/immobilier/frais-de-notaire/). Pour savoir si l'achat l'emporte sur la location dans ton cas, il faut [comparer l'achat et la location sur la même durée](/immobilier/acheter-ou-louer/).
 
 Deux atouts fiscaux. La plus-value réalisée en revendant ta résidence principale est totalement exonérée[^4]. Et si ton patrimoine immobilier net taxable dépasse un jour 1 300 000 €, seuil de l'impôt sur la fortune immobilière (IFI), ta résidence principale bénéficie d'un abattement de 30 %[^15].
 

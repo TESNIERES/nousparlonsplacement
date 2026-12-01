@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-11-02",
+  "miseAJour": "2026-12-01",
   "evenements": [
     {
       "id": "journees-economie-2026",
@@ -102,7 +102,7 @@
       "source": {
         "titre": "World Economic Forum Annual Meeting 2027 (Destination Davos Klosters)",
         "url": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027",
-        "date": "page consultée le 2 novembre 2026"
+        "date": "page consultée le 1er décembre 2026"
       },
       "verifie": false
     },
@@ -375,7 +375,7 @@
       "source": {
         "titre": "Participez à la Semaine de l'Éducation Financière",
         "url": "https://www.banque-france.fr/fr/evenements/participez-la-semaine-de-leducation-financiere",
-        "date": "mise en ligne le 26 février 2026, page consultée le 2 novembre 2026"
+        "date": "mise en ligne le 26 février 2026, page consultée le 1er décembre 2026"
       },
       "verifie": true
     },
@@ -396,7 +396,7 @@
       "source": {
         "titre": "Accueil | Paris Finance Forum",
         "url": "https://parisfinanceforum.com/",
-        "date": "page consultée le 2 novembre 2026"
+        "date": "page consultée le 1er décembre 2026"
       },
       "verifie": true
     },
@@ -415,9 +415,9 @@
       "description": "Conférence annuelle de la Banque centrale européenne. Elle réunit sur invitation banquiers centraux, universitaires et économistes, et elle est retransmise en direct sur le site de la BCE.",
       "site": "https://www.ecb.europa.eu/press/conferences/ecbforum/html/index.fr.html",
       "source": {
-        "titre": "ECB Forum on Central Banking",
-        "url": "https://www.ecb.europa.eu/press/conferences/ecbforum/html/index.fr.html",
-        "date": "page consultée le 2 novembre 2026"
+        "titre": "ECB Forum on Central Banking, For media",
+        "url": "https://www.ecb.europa.eu/press/conferences/ecbforum/media/html/index.en.html",
+        "date": "page consultée le 1er décembre 2026"
       },
       "verifie": true
     },
@@ -438,7 +438,7 @@
       "source": {
         "titre": "Register - Les Rencontres Économiques",
         "url": "https://www.lesrencontreseconomiques.fr/en/register/",
-        "date": "page consultée le 2 novembre 2026"
+        "date": "page consultée le 1er décembre 2026"
       },
       "verifie": true
     }

@@ -5,7 +5,7 @@ description: "Comment marche une obligation : le coupon, le remboursement, pourq
 categorie: bourse
 type: article
 publie: 2026-11-29
-misAJour: 2026-11-29
+misAJour: 2026-12-01
 motCle: "obligation comment ça marche"
 chiffre:
   valeur: "4,88 %"
@@ -104,7 +104,7 @@ Sur un compte-titres, les coupons versés en 2026 subissent dès leur perception
 
 > **Exemple.** Ton obligation de 1 000 € à 3 % te verse un coupon de 30 € en 2026. Le prélèvement de 31,4 % retient 9,42 €, et 20,58 € arrivent sur ton compte espèces. L'acompte s'impute ensuite sur l'impôt dû au titre de 2026.
 
-> **À savoir.** L'acompte de 12,8 % n'est pas dû par tout le monde. Pour les intérêts, tu peux en être dispensé si ton revenu fiscal de référence de l'avant-dernière année est inférieur à 25 000 € pour une personne seule, ou 50 000 € pour un couple marié ou pacsé : des seuils plus bas que pour les dividendes[^9]. La demande se fait par une attestation sur l'honneur remise à l'établissement payeur, au plus tard le 30 novembre de l'année qui précède le versement, soit le 30 novembre 2026 pour les intérêts de 2027[^9][^8]. La dispense ne couvre pas les prélèvements sociaux[^9]. Le détail est dans notre fiche sur le [prélèvement forfaitaire non libératoire](/lexique/prelevement-forfaitaire-non-liberatoire/).
+> **À savoir.** L'acompte de 12,8 % n'est pas dû par tout le monde. Pour les intérêts, tu peux en être dispensé si ton revenu fiscal de référence de l'avant-dernière année est inférieur à 25 000 € pour une personne seule, ou 50 000 € pour un couple marié ou pacsé : des seuils plus bas que pour les dividendes[^9]. La demande se fait par une attestation sur l'honneur remise à l'établissement payeur, au plus tard le 30 novembre de l'année qui précède le versement[^9][^8]. L'échéance du 30 novembre 2026, pour les intérêts de 2027, est passée : la prochaine est le 30 novembre 2027, pour les intérêts de 2028[^8]. La dispense ne couvre pas les prélèvements sociaux[^9]. Le détail est dans notre fiche sur le [prélèvement forfaitaire non libératoire](/lexique/prelevement-forfaitaire-non-liberatoire/).
 
 Si tu revends une obligation plus cher que ton prix d'achat, la plus-value est imposée comme celle d'une action : 12,8 % d'impôt, ou le barème sur option, plus 18,6 % de prélèvements sociaux[^10]. Une moins-value s'impute sur les plus-values de même nature de l'année ou des dix années suivantes, jamais sur ton revenu global[^10]. Détenues à travers une assurance-vie ou un plan d'épargne salariale, les obligations relèvent des règles fiscales propres à ces enveloppes, et non de celles du compte-titres.
 
@@ -126,6 +126,6 @@ Le lien entre les taux obligataires et le rendement de l'assurance-vie en euros 
 [^5]: [Plan d'épargne en actions (PEA)](https://www.service-public.gouv.fr/particuliers/vosdroits/F2385), Service-Public.fr (DILA), fiche F2385, vérifiée le 22 mai 2026, page consultée le 29 novembre 2026.
 [^6]: [J'ai des valeurs mobilières, comment sont-elles imposées ?](https://www.impots.gouv.fr/particulier/questions/jai-des-valeurs-mobilieres-comment-sont-elles-imposees), impots.gouv.fr (DGFiP), mise à jour le 20 mars 2026, page consultée le 29 novembre 2026.
 [^7]: [Les revenus mobiliers](https://www.impots.gouv.fr/particulier/les-revenus-mobiliers), impots.gouv.fr (DGFiP), mise à jour le 8 avril 2026, page consultée le 29 novembre 2026. Obligations et titres d'emprunt négociables, option globale pour le barème, abattement de 40 % réservé aux dividendes.
-[^8]: [Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_6?idFicheParent=F2613), Service-Public.fr (DILA), fiche F34913, rubrique des placements à revenu fixe, vérifiée le 15 avril 2026, page consultée le 29 novembre 2026.
+[^8]: [Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_6?idFicheParent=F2613), Service-Public.fr (DILA), fiche F34913, rubrique des placements à revenu fixe, vérifiée le 15 avril 2026, page consultée le 1er décembre 2026.
 [^9]: [Puis-je bénéficier d'une dispense du prélèvement forfaitaire non libératoire ?](https://www.impots.gouv.fr/particulier/questions/puis-je-beneficier-dune-dispense-du-prelevement-forfaitaire-non-liberatoire), impots.gouv.fr (DGFiP), mise à jour le 7 avril 2026, page consultée le 29 novembre 2026.
 [^10]: [Les cessions mobilières](https://www.impots.gouv.fr/particulier/les-cessions-mobilieres), impots.gouv.fr (DGFiP), mise à jour le 8 avril 2026, page consultée le 29 novembre 2026. Les obligations et autres titres d'emprunt négociables sont des valeurs mobilières ; imputation des moins-values sur les plus-values de même nature de l'année et des dix années suivantes.

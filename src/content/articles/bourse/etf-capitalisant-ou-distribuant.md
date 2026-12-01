@@ -5,7 +5,7 @@ description: "ETF capitalisant ou distribuant : la différence, l'impôt dans un
 categorie: bourse
 type: article
 publie: 2026-11-26
-misAJour: 2026-11-26
+misAJour: 2026-12-01
 motCle: "etf capitalisant ou distribuant"
 chiffre:
   valeur: "31,4 %"
@@ -26,7 +26,7 @@ faq:
   - q: "Comment est imposé un ETF distribuant sur un compte-titres ?"
     r: "En 2026, chaque revenu versé subit dès sa perception un prélèvement de 31,4 % : 12,8 % d'acompte d'impôt sur le revenu et 18,6 % de prélèvements sociaux. L'année suivante, tu déclares ces revenus et l'acompte s'impute sur l'impôt dû, au taux forfaitaire de 12,8 % ou au barème progressif sur option. Un ETF capitalisant ne verse rien : il n'est imposé qu'à la vente, sur la plus-value."
   - q: "Peut-on être dispensé de l'acompte de 12,8 % sur les revenus d'un ETF ?"
-    r: "Oui, si ton revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € pour une personne seule, ou 75 000 € pour un couple marié ou pacsé. Tu remets une attestation sur l'honneur à l'établissement qui verse les revenus, au plus tard le 30 novembre de l'année précédant le paiement : le 30 novembre 2026 pour 2027. La dispense ne couvre pas les prélèvements sociaux."
+    r: "Oui, si ton revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € pour une personne seule, ou 75 000 € pour un couple marié ou pacsé. Tu remets une attestation sur l'honneur à l'établissement qui verse les revenus, au plus tard le 30 novembre de l'année précédant le paiement : le 30 novembre 2027 pour 2028. La dispense ne couvre pas les prélèvements sociaux."
 liens:
   - /bourse/etf/
   - /bourse/pea-ou-assurance-vie/
@@ -79,7 +79,7 @@ Avec un ETF capitalisant, aucun revenu ne t'est versé, donc rien n'est retenu p
 
 Dans les deux cas, tu peux opter pour le barème progressif en cochant la case 2OP de ta déclaration[^6]. L'abattement de 40 % est alors appliqué aux revenus distribués qui y sont éligibles, alors qu'il ne s'applique pas au prélèvement forfaitaire[^7]. Lequel des deux régimes coûte le moins dépend de ta situation : notre guide de la [fiscalité des placements](/fiscalite/fiscalite-des-placements/) les compare.
 
-> **À savoir.** Si ton revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € pour une personne seule, ou 75 000 € pour un couple marié ou pacsé, tu peux demander à être dispensé de l'acompte de 12,8 % sur les dividendes et autres revenus distribués. La demande prend la forme d'une attestation sur l'honneur remise à l'établissement qui verse les revenus, au plus tard le 30 novembre de l'année précédant le paiement : le 30 novembre 2026 pour une dispense en 2027. La dispense ne concerne pas les prélèvements sociaux[^13][^14]. Plus de détails dans notre article sur le [compte-titres ordinaire](/bourse/compte-titres-ordinaire/).
+> **À savoir.** Si ton revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € pour une personne seule, ou 75 000 € pour un couple marié ou pacsé, tu peux demander à être dispensé de l'acompte de 12,8 % sur les dividendes et autres revenus distribués. La demande prend la forme d'une attestation sur l'honneur remise à l'établissement qui verse les revenus, au plus tard le 30 novembre de l'année précédant le paiement. L'échéance du 30 novembre 2026, pour une dispense en 2027, est passée : la prochaine est le 30 novembre 2027, pour une dispense en 2028. La dispense ne concerne pas les prélèvements sociaux[^13][^14]. Plus de détails dans notre article sur le [compte-titres ordinaire](/bourse/compte-titres-ordinaire/).
 
 ## Quel effet sur 10, 20 ou 30 ans ?
 
@@ -102,7 +102,7 @@ Quelques questions à te poser avant de choisir entre les deux versions d'un ETF
 - Dans quelle enveloppe vas-tu le loger : PEA, assurance-vie ou compte-titres ?
 - As-tu besoin d'un revenu régulier, ou cherches-tu à faire grossir ton capital sur la durée ?
 - Si tu choisis la version distribuante, réinvestiras-tu ses revenus, et pour quels frais de courtage ?
-- Sur un compte-titres, ton revenu fiscal de référence te permet-il de demander la dispense d'acompte avant l'échéance du 30 novembre ?
+- Sur un compte-titres, ton revenu fiscal de référence te permet-il de demander la dispense d'acompte avant l'échéance du 30 novembre 2027 ?
 - Quel est ton horizon : quelques années, ou plusieurs décennies ?
 
 Pour faire le calcul avec tes propres chiffres, un conseiller en investissements financiers ou un expert-comptable peut t'aider.
@@ -120,4 +120,4 @@ Pour faire le calcul avec tes propres chiffres, un conseiller en investissements
 [^11]: [Pourquoi et comment investir en fonds et SICAV ?](https://www.amf-france.org/sites/institutionnel/files/contenu_simple/guide/guide_pedagogique/Pourquoi%20et%20comment%20investir%20en%20fonds%20et%20SICAV.pdf), Autorité des marchés financiers (AMF), novembre 2017, page consultée le 26 novembre 2026.
 [^12]: [Impôt sur le revenu - Comment sont imposés les revenus d'un contrat d'assurance-vie ?](https://www.service-public.gouv.fr/particuliers/vosdroits/F22414), Service-Public.fr (DILA), fiche F22414, vérifiée le 15 avril 2026, page consultée le 26 novembre 2026.
 [^13]: [Puis-je bénéficier d'une dispense du prélèvement forfaitaire non libératoire ?](https://www.impots.gouv.fr/particulier/questions/puis-je-beneficier-dune-dispense-du-prelevement-forfaitaire-non-liberatoire), impots.gouv.fr (DGFiP), mise à jour le 7 avril 2026, page consultée le 26 novembre 2026. Seuils de revenu fiscal de référence de l'année N-2 pour les dividendes, attestation sur l'honneur, prélèvements sociaux non concernés.
-[^14]: [Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7?idFicheParent=F2613), Service-Public.fr (DILA), fiche F34913, vérifiée le 15 avril 2026, page consultée le 26 novembre 2026. Demande au plus tard le 30 novembre 2026 pour une dispense en 2027.
+[^14]: [Impôt sur le revenu - Revenus d'épargne et de placement - Revenus 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F34913/1_7?idFicheParent=F2613), Service-Public.fr (DILA), fiche F34913, vérifiée le 15 avril 2026, page consultée le 1er décembre 2026. Demande au plus tard le 30 novembre de l'année précédant le paiement (le 30 novembre 2026 pour une dispense en 2027).
