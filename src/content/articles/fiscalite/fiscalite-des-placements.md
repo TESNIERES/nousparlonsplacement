@@ -237,7 +237,7 @@ Chaque établissement qui t'a versé des revenus de capitaux t'adresse un **impr
 | Plus-values de crypto-actifs | Formulaire 2086, puis cases 3AN ou 3BN ; option en case 3CN[^17] |
 | Loyers de SCPI au micro-foncier | Ligne 4BE, montant brut[^15] |
 
-Si tu détiens des comptes sur des plateformes de crypto-actifs à l'étranger, tu dois aussi les déclarer, en ligne en fin de déclaration ou sur l'imprimé n° 3916-3916 bis[^17].
+Si tu détiens des comptes sur des plateformes de crypto-actifs à l'étranger, tu dois aussi les déclarer, en ligne en fin de déclaration ou sur l'imprimé n° 3916-3916 bis[^17]. La même obligation vaut pour tous les comptes et contrats détenus hors de France[^19] : qui est concerné, comment déclarer et ce que coûte un oubli sont expliqués dans notre article sur [la déclaration d'un compte à l'étranger](/fiscalite/declarer-un-compte-a-l-etranger/).
 
 Les revenus perçus en 2026 se déclarent lors de la déclaration de 2027[^8].
 
@@ -270,3 +270,4 @@ Pour une situation particulière (expatriation, revenus importants, transmission
 [^16]: [Impôt sur le revenu - Plus-value immobilière](https://www.service-public.gouv.fr/particuliers/vosdroits/F10864), Service-Public.fr (DILA), mise à jour le 15 avril 2026.
 [^17]: [Comment déclarer les plus ou moins values sur cessions d'actifs numériques (cryptomonnaies...) ?](https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques), impots.gouv.fr (DGFiP), mise à jour le 17 juillet 2026.
 [^18]: [Les revenus mobiliers](https://www.impots.gouv.fr/particulier/les-revenus-mobiliers), impots.gouv.fr, mise à jour le 8 avril 2026.
+[^19]: [Comment déclarer mes comptes et mes contrats d'assurance vie détenus à l'étranger ?](https://www.impots.gouv.fr/international-particulier/questions/je-viens-ou-je-reviens-en-france-et-je-ne-conserve-pas-dinterets), impots.gouv.fr (DGFiP), modifié le 10 mars 2026, page consultée le 2 décembre 2026.
