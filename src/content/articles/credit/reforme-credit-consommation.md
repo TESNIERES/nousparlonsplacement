@@ -5,7 +5,7 @@ description: "Paiement en plusieurs fois, mini-crédits, découverts, LOA : ce q
 categorie: credit
 type: actualite
 publie: 2026-11-20
-misAJour: 2026-11-20
+misAJour: 2026-12-03
 motCle: "nouvelles règles crédit consommation"
 chiffre:
   valeur: "100 000 €"
@@ -26,7 +26,7 @@ faq:
   - q: "Quel est le taux d'usure d'une location avec option d'achat ?"
     r: "Depuis le 20 novembre 2026, la Banque de France classe la location avec option d'achat parmi les crédits de trésorerie, avec un seuil propre de 10,99 %. Le TAEG d'une LOA conclue depuis cette date ne peut pas le dépasser. Les autres seuils du crédit à la consommation restent ceux applicables depuis le 1er octobre 2026 : 23,60 % jusqu'à 3 000 €, 15,76 % jusqu'à 6 000 €, 8,56 % au-delà."
   - q: "Combien de temps ai-je pour me rétracter d'un crédit à la consommation ?"
-    r: "Tu disposes de 14 jours calendaires à compter de la remise des informations obligatoires. Si tu n'as pas reçu le contrat ou ces informations, le délai est porté à 12 mois et 14 jours à compter de la souscription. Ces règles valent pour les contrats de crédit à la consommation conclus depuis le 20 novembre 2026."
+    r: "Tu disposes de 14 jours calendaires à compter de l'acceptation de l'offre, ou de la réception des informations obligatoires si elle est plus tardive. Si tu n'as reçu ni l'offre ni ces informations, le délai expire 12 mois et 14 jours après la conclusion du contrat. Les contrats de crédit en cours au 20 novembre 2026 restent soumis aux règles antérieures."
 liens:
   - /credit/taeg/
   - /protection/frais-bancaires-plafonnes/
@@ -89,10 +89,10 @@ Avant la signature, le prêteur te remet obligatoirement la fiche d'informations
 La publicité est elle aussi encadrée. Toute communication sur un crédit à la consommation doit être claire, loyale et non trompeuse, et porter la mention « Attention ! Un crédit coûte de l'argent et doit être remboursé. » Il est interdit de mettre en avant la facilité d'obtention d'un crédit[^1].
 
 ```graphique
-{"type":"flux","titre":"Quatre garde-fous encadrent la souscription d'un crédit à la consommation","etapes":[{"titre":"Une publicité encadrée","texte":"Avec la mention « Attention ! Un crédit coûte de l'argent et doit être remboursé. »"},{"titre":"Une analyse de solvabilité","texte":"Le crédit n'est accordé que si tu peux le rembourser."},{"titre":"Une fiche normalisée","texte":"Montant, durée, taux débiteur, TAEG et coût total dû."},{"titre":"14 jours pour te rétracter","texte":"À compter de la remise des informations obligatoires."}],"source":"Service-Public.fr, actualité A18451, 17 novembre 2026"}
+{"type":"flux","titre":"Quatre garde-fous encadrent la souscription d'un crédit à la consommation","etapes":[{"titre":"Une publicité encadrée","texte":"Avec la mention « Attention ! Un crédit coûte de l'argent et doit être remboursé. »"},{"titre":"Une analyse de solvabilité","texte":"Le crédit n'est accordé que si tu peux le rembourser."},{"titre":"Une fiche normalisée","texte":"Montant, durée, taux débiteur, TAEG et coût total dû."},{"titre":"14 jours pour te rétracter","texte":"À compter de l'acceptation de l'offre, ou de la remise des informations si elle est plus tardive."}],"source":"Service-Public.fr, actualité A18451, 17 novembre 2026 ; Légifrance, code de la consommation, article L312-19"}
 ```
 
-Le délai de rétractation est de 14 jours calendaires, à compter de la remise des informations obligatoires. Si tu n'as pas reçu le contrat ou ces informations, il est porté à 12 mois et 14 jours à compter de la souscription[^1].
+Le délai de rétractation est de 14 jours calendaires. Il court à partir de l'acceptation de l'offre, ou de la réception des conditions du contrat et des informations obligatoires si elle est plus tardive. Si tu n'as reçu ni l'offre ni ces informations, il expire 12 mois et 14 jours après la conclusion du contrat, et il n'expire pas si le prêteur ne t'a jamais informé de ce droit[^1][^9]. Les démarches, le cas du crédit affecté et celui du crédit immobilier sont détaillés dans notre article sur [le délai de rétractation d'un crédit](/credit/delai-de-retractation-credit/).
 
 ## Quel taux maximal pour une location avec option d'achat ?
 
@@ -136,3 +136,4 @@ Pour une situation particulière, un intermédiaire en crédit ou une associatio
 [^6]: [Taux d'usure et taux effectifs moyens pratiqués par les établissements de crédit et les sociétés de financement](https://www.banque-france.fr/system/files/webstats/Taux_dusure_2026T4_20261109/FR_202610_RESULT_TABLEAU_INTERNET_USURE_20Oct26.pdf), Banque de France, taux d'usure applicables au 20 novembre 2026 (notes 1, 2, 4 et 5), page consultée le 20 novembre 2026.
 [^7]: [Location de voiture : LOA (location avec option d'achat) ou LLD (location longue durée)](https://www.service-public.gouv.fr/particuliers/vosdroits/F2437), Service-Public.fr (DILA), fiche F2437, vérifiée le 12 juin 2026, page consultée le 20 novembre 2026.
 [^8]: [Tout savoir sur le crédit à la consommation](https://www.economie.gouv.fr/particuliers/tout-savoir-credit-consommation), ministère de l'Économie et des Finances, page consultée le 20 novembre 2026.
+[^9]: [Article L312-19 du code de la consommation](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052190660), Légifrance, version en vigueur depuis le 20 novembre 2026 (ordonnance n° 2025-880 du 3 septembre 2025, article 25 ; dispositions transitoires à l'article 99), page consultée le 3 décembre 2026.
