@@ -110,7 +110,7 @@ La période transitoire du règlement européen MiCA a pris fin le 1er juillet 2
 
 Deux sources permettent la vérification. La liste blanche des PSCA de l'AMF recense les prestataires autorisés par l'AMF ou par l'autorité d'un autre pays de l'Union à fournir leurs services en France[^1]. Elle n'est pas mise à jour en temps réel : l'AMF renvoie au registre de l'ESMA[^6], mis à jour chaque semaine[^12]. Un prestataire établi hors de l'Union ne peut ni fournir ces services à des clients européens ni les solliciter, sauf démarche venant exclusivement du client[^11].
 
-Même avec un prestataire agréé, les crypto-actifs restent des actifs très [volatils](/lexique/volatilite/) : tu peux perdre tout ou partie de ta mise.
+Même avec un prestataire agréé, les crypto-actifs restent des actifs très [volatils](/lexique/volatilite/) : tu peux perdre tout ou partie de ta mise. Ce que l'agrément t'apporte, et ce qu'il ne couvre pas, est détaillé dans notre article sur [la réglementation crypto MiCA](/bourse/crypto-actifs-mica/).
 
 ## Que faire en cas de doute ?
 

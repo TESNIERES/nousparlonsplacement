@@ -223,7 +223,7 @@ Pour un particulier, les plus-values réalisées en vendant des crypto-actifs co
 - l'option pour le barème se fait séparément, en case 3CN, et elle est définitive[^17] ;
 - une moins-value ne s'impute que sur les plus-values de même nature de la même année et ne se reporte pas[^17].
 
-Les crypto-actifs sont très volatils : une perte en capital, y compris totale, est possible.
+Les crypto-actifs sont très volatils : une perte en capital, y compris totale, est possible. Les règles qui encadrent les plateformes depuis juillet 2026 sont expliquées dans notre article sur [la réglementation crypto MiCA](/bourse/crypto-actifs-mica/).
 
 ## Comment déclarer tes revenus de placement ?
 
